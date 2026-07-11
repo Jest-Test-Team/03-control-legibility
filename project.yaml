@@ -1,0 +1,24 @@
+id: "03"
+slug: control-legibility
+name: "Control Legibility"
+zh_name: "控制系統可理解性稽核"
+status: concept
+maturity: blueprint
+core_question: "系統為什麼處於目前狀態，且操作人員能否在壓力下解釋、修改與回滾？"
+building_concept: "Building Management System Legibility（建築控制可理解性）"
+entities:
+  - Control
+  - Policy
+  - State
+  - CausalEdge
+  - Explanation
+metrics:
+  - control_depth
+  - policy_overlap
+  - unknown_override_count
+  - rollback_steps
+  - explanation_coverage
+governance:
+  consequential_decision: human-review-required
+  production_data: prohibited-in-blueprint
+  evidence_provenance: required
